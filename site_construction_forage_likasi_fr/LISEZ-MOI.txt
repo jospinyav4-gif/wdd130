@@ -1,0 +1,11 @@
+SITE WEB EN FRANÇAIS — LIKASI, RDC
+
+1. Dézippez le dossier et ouvrez-le dans VS Code (File > Open Folder).
+2. Ouvrez index.html avec Live Server pour voir le site.
+3. Remplacez « NOM DE L'ENTREPRISE » et le N du logo dans index.html par le vrai nom/initiale.
+4. Dans script.js, remplacez NUMERO_WHATSAPP par votre numéro au format international chiffres uniquement (ex. 243XXXXXXXXX).
+5. Dans index.html, remplacez téléphone, email et coordonnées.
+6. Photos personnelles de forage incluses dans images/. Vous pouvez ajouter vos propres photos dans ce dossier et modifier les chemins dans index.html/style.css.
+7. Certaines photos illustratives de construction sont chargées depuis Unsplash (internet requis).
+8. Le formulaire prépare le message dans WhatsApp; il n'enregistre pas les demandes dans une base de données.
+9. Pour publication en ligne, nous pourrons déployer sur Netlify puis connecter un nom de domaine.
