@@ -4,14 +4,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contact White Water Rafting for information about rafting adventures, reservations, and questions. Meet our team and send us a message.">
+    <meta name="description" content="Contact White Water Rafting to ask questions about our rafting adventures, reservations, and services. Meet our team and send us a message.">
     <meta name="author" content="Jospin Yav">
     <title>Contact Us | White Water Rafting</title>
-    <link rel="stylesheet" href="rafting.css">
+    <link rel="stylesheet" href="styles/rafting.css">
 </head>
+
 <body>
     <header>
-        <img src="images/logo.png" alt="White Water Rafting Logo">
+        <img src="images/logo.png" alt="White Water Rafting Company Logo">
+
         <nav>
             <a href="index.html">Home</a>
             <a href="about.html">About Us</a>
@@ -20,26 +22,39 @@
         </nav>
     </header>
 
-    <main>
-        <div class="contact-title">
-            <h1>Contact Us</h1>
-        </div>
+    <main class="contact-main">
 
-        <section class="company-contact">
-            <div class="company-info">
-                <h2>Get in Touch</h2>
+        <section class="contact-title">
+            <h1>Contact Us</h1>
+            <p>
+                We would love to hear from you! Whether you have questions
+                about our rafting adventures, reservations, or services,
+                our team is ready to help.
+            </p>
+        </section>
+
+        <section class="contact-info">
+            <div class="contact-details">
+                <h2>Our Information</h2>
 
                 <p><strong>Address:</strong> 123 River Road, Adventure City, USA</p>
-                <p><strong>Phone:</strong> +1 (555) 123-4567</p>
-                <p><strong>Email:</strong> info@whitewaterrafting.com</p>
 
-                <h3>Our Location</h3>
+                <p><strong>Phone:</strong> +243 991 866118</p>
 
+                <p><strong>Email:</strong> jospinyav4@gmail.com</p>
+
+                <p>
+                    <strong>Business Hours:</strong><br>
+                    Monday - Friday: 8:00 AM - 5:00 PM<br>
+                    Saturday: 9:00 AM - 4:00 PM<br>
+                    Sunday: Closed
+                </p>
+            </div>
+
+            <div class="contact-map">
                 <iframe
-                    src="https://www.google.com/maps?q=Salt+Lake+City+Utah&output=embed"
-                    title="Map showing our location"
-                    width="100%"
-                    height="300"
+                    src="https://maps.google.com/maps?q=Colorado%20River&t=&z=9&ie=UTF8&iwloc=&output=embed"
+                    title="Map showing the Colorado River"
                     loading="lazy">
                 </iframe>
             </div>
@@ -48,87 +63,112 @@
         <section class="employee-section">
             <h2>Meet Our Team</h2>
 
-            <div class="employee-profiles">
-                <figure>
-                    <img src="images/employee1.jpg" alt="Our rafting company manager">
-                    <figcaption>John Smith – Company Manager</figcaption>
+            <p class="employee-intro">
+                Our team of experienced professionals is dedicated to
+                providing safe, exciting, and unforgettable rafting experiences.
+            </p>
+
+            <div class="employee-container">
+
+                <figure class="employee-card">
+                    <img src="images/yavday.JPG" alt="Dayson Day, our head rafting guide">
+                    <figcaption>
+                        <h3>Dayson Day</h3>
+                        <p>Head Rafting Guide</p>
+                    </figcaption>
                 </figure>
 
-                <figure>
-                    <img src="images/employee2.jpg" alt="Our rafting adventure guide">
-                    <figcaption>Sarah Johnson – Lead Rafting Guide</figcaption>
+                <figure class="employee-card">
+                    <img src="images/jospin.jpg" alt="Caleb Bunell, our safety instructor">
+                    <figcaption>
+                        <h3>Caleb Bunell</h3>
+                        <p>Safety Instructor</p>
+                    </figcaption>
                 </figure>
 
-                <figure>
-                    <img src="images/employee3.jpg" alt="Our customer service representative">
-                    <figcaption>Michael Brown – Customer Service</figcaption>
+                <figure class="employee-card">
+                    <img src="images/mbumb.JPG" alt="Jospin Yav, our customer service manager">
+                    <figcaption>
+                        <h3>Jospin Yav</h3>
+                        <p>Customer Service Manager</p>
+                    </figcaption>
                 </figure>
+
             </div>
         </section>
 
         <section class="contact-form-section">
             <h2>Send Us a Message</h2>
-            <p>Have a question about our rafting adventures? Fill out the form below and we will get back to you.</p>
 
-            <form action="#" method="post">
+            <p>
+                Have a question or suggestion? Fill out the form below
+                and let us know how we can help you.
+            </p>
 
-                <fieldset>
-                    <legend>Contact Information</legend>
+            <form action="#" method="get" class="contact-form">
 
+                <div class="form-item">
                     <label for="fullname">Full Name:</label>
                     <input type="text" id="fullname" name="fullname" required>
+                </div>
 
+                <div class="form-item">
                     <label for="email">Email Address:</label>
                     <input type="email" id="email" name="email" required>
-                </fieldset>
+                </div>
 
-                <fieldset>
-                    <legend>Purpose of Message</legend>
+                <fieldset class="form-purpose">
+                    <legend>What is the purpose of your message?</legend>
 
-                    <label>
-                        <input type="radio" name="purpose" value="general" required>
+                    <label for="general">
+                        <input type="radio" id="general" name="purpose" value="general" required>
                         General Inquiry
                     </label>
 
-                    <label>
-                        <input type="radio" name="purpose" value="reservation">
+                    <label for="reservation">
+                        <input type="radio" id="reservation" name="purpose" value="reservation">
                         Reservation Question
                     </label>
 
-                    <label>
-                        <input type="radio" name="purpose" value="suggestion">
+                    <label for="suggestion">
+                        <input type="radio" id="suggestion" name="purpose" value="suggestion">
                         Website Suggestion
                     </label>
                 </fieldset>
 
-                <fieldset>
-                    <legend>Your Message</legend>
-
+                <div class="form-item">
                     <label for="message">Message:</label>
-                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
 
-                    <label class="newsletter-label" for="newsletter">
-                        <input type="checkbox" id="newsletter" name="newsletter">
+                <div class="newsletter">
+                    <label for="subscribe">
+                        <input type="checkbox" id="subscribe" name="subscribe">
                         Please subscribe me to the monthly newsletter
                     </label>
-                </fieldset>
+                </div>
 
-                <button type="submit">Send Message</button>
+                <button type="submit" class="submit-button">Send Message</button>
+
             </form>
         </section>
+
     </main>
 
     <footer>
         <p>&copy; 2026 White Water Rafting | Jospin Yav</p>
-        <nav class="sociallinks">
+
+        <nav class="socialmedia">
             <a href="https://facebook.com">
-                <img src="images/facebook.png" alt="Facebook">
+                <img src="images/facebook.svg" alt="Facebook">
             </a>
+
             <a href="https://instagram.com">
-                <img src="images/instagram.png" alt="Instagram">
+                <img src="images/instagram.svg" alt="Instagram">
             </a>
+
             <a href="https://twitter.com">
-                <img src="images/twitter.png" alt="Twitter">
+                <img src="images/twitter.svg" alt="Twitter">
             </a>
         </nav>
     </footer>
