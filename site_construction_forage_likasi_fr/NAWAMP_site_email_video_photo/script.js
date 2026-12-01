@@ -1,5 +1,5 @@
 // Remplacez ce numéro par votre WhatsApp, avec indicatif pays et chiffres uniquement.
-const NUMERO_WHATSAPP="000000000000"; // Exemple RDC: 243XXXXXXXXX, sans + ni espaces
+const NUMERO_WHATSAPP="243990557777"; // NAWAMP, numéro fourni, sans + ni espaces
 const urlWa="https://wa.me/"+NUMERO_WHATSAPP;
 document.getElementById("year").textContent=new Date().getFullYear();
 const menu=document.getElementById("menu"),nav=document.getElementById("nav");menu.addEventListener("click",()=>nav.classList.toggle("open"));nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));

@@ -9,3 +9,11 @@ SITE WEB EN FRANÇAIS — LIKASI, RDC
 7. Certaines photos illustratives de construction sont chargées depuis Unsplash (internet requis).
 8. Le formulaire prépare le message dans WhatsApp; il n'enregistre pas les demandes dans une base de données.
 9. Pour publication en ligne, nous pourrons déployer sur Netlify puis connecter un nom de domaine.
+
+
+MISE A JOUR (1 DECEMBRE 2026):
+- Email ajouté: nawampconstructionforage@gmail.com (lien mailto).
+- Photo supplémentaire de la machine de forage ajoutée à la galerie.
+- Vidéo Drilling.mp4 ajoutée à une section vidéo avec contrôles de lecture.
+
+Conservez videos-forage.mp4 à la racine du dossier du site et images/forage-chantier-3.webp dans le dossier images.
